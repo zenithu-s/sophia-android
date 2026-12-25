@@ -1,0 +1,16 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "date": "2026-12-25",
+  "apk": "REPLACE_WITH_YOUR_APK_URL",
+  "size": 5773021,
+  "sha256": "83923e86605f910bf5121419903f91eca50aa55a6791434fb1c8558ebb114483",
+  "minSdk": 26,
+  "notes": [
+    { "kind": "new", "title": "Replay gain", "text": "Play every song at a similar loudness." },
+    { "kind": "new", "title": "Car mode", "text": "Big buttons for driving." },
+    { "kind": "new", "title": "Picture-in-picture", "text": "Keep video playing when you leave the app." },
+    { "kind": "new", "title": "Android Auto", "text": "Playback on your car's head unit." }
+  ],
+  "beta": true
+}
