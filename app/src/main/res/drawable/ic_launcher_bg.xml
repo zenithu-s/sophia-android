@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The night plate with its aurora glow, in Sophia's indigo-and-teal palette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <path android:pathData="M0,0h1024v1024h-1024z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="1024" android:endY="1024">
+                <item android:offset="0" android:color="#FF151038" />
+                <item android:offset="1" android:color="#FF080714" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M0,0h1024v1024h-1024z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="920" android:centerY="120" android:gradientRadius="700">
+                <item android:offset="0" android:color="#552DD4BF" />
+                <item android:offset="1" android:color="#002DD4BF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M0,0h1024v1024h-1024z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="150" android:centerY="920" android:gradientRadius="780">
+                <item android:offset="0" android:color="#667C6AF7" />
+                <item android:offset="1" android:color="#007C6AF7" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- The note's ripples, centred on the note head as placed in the foreground -->
+    <group android:translateX="512" android:translateY="512">
+        <group android:scaleX="0.8" android:scaleY="0.8">
+            <group android:translateX="-480" android:translateY="-534">
+                <path
+                    android:strokeColor="#13FFFFFF"
+                    android:strokeWidth="7"
+                    android:pathData="M410,272a230,230 0 1,0 460,0a230,230 0 1,0 -460,0" />
+                <path
+                    android:strokeColor="#13FFFFFF"
+                    android:strokeWidth="7"
+                    android:pathData="M280,272a360,360 0 1,0 720,0a360,360 0 1,0 -720,0" />
+                <path
+                    android:strokeColor="#13FFFFFF"
+                    android:strokeWidth="7"
+                    android:pathData="M140,272a500,500 0 1,0 1000,0a500,500 0 1,0 -1000,0" />
+            </group>
+        </group>
+    </group>
+    <path android:pathData="M0,0h1024v560h-1024z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="560">
+                <item android:offset="0" android:color="#29FFFFFF" />
+                <item android:offset="1" android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

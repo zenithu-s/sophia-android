@@ -1,17 +1,16 @@
 {
   "versionCode": 3,
   "versionName": "1.0.2",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "apk": "https://github.com/zenithu-s/sophia-android/releases/download/v1.0.2/app-web-release.apk",
-  "size": 18169706,
-  "sha256": "0f9f79a9633c582b0ab2fa772593924366eaaace3e562016389507d233fcb724",
+  "size": 18287216,
+  "sha256": "553db99df2b5103938e4eeb4b7ddb4f250839d06807caf8aa758a1ae42106337",
   "minSdk": 26,
   "notes": [
     { "kind": "bugfix", "title": "Removed car mode", "text": "Removed car mode feature." },
     { "kind": "bugfix", "title": "Removed replay gain", "text": "Removed replay gain feature." },
     { "kind": "bugfix", "title": "Removed hidara credits", "text": "Removed hidara / NiMAA credits and references." },
-    { "kind": "new", "title": "Android Auto", "text": "Android Auto / Android Automotive media support for car head units." },
-    { "kind": "new", "title": "Android TV", "text": "Android TV Leanback browsing interface for 10-foot screens." }
+    { "kind": "new", "title": "Android Auto", "text": "Android Auto / Android Automotive media support for car head units." }
   ],
   "beta": true
 }

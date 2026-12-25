@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The mark alone, for Android's themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <group android:translateX="512" android:translateY="512">
+        <group android:scaleX="0.8" android:scaleY="0.8">
+            <group android:translateX="-480" android:translateY="-534">
+                <path
+                    android:strokeColor="#FFFFFFFF"
+                    android:strokeWidth="84"
+                    android:strokeLineCap="round"
+                    android:pathData="M640,400C640,270 350,270 350,400C350,500 640,460 640,660C640,790 350,790 350,660M640,400V250" />
+                <group android:pivotX="640" android:pivotY="272" android:rotation="-20">
+                    <path
+                        android:fillColor="#FFFFFFFF"
+                        android:pathData="M550,272a90,72 0 1,0 180,0a90,72 0 1,0 -180,0z" />
+                </group>
+            </group>
+        </group>
+    </group>
+</vector>

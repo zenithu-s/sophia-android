@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Sophia mark: an "S" whose top end carries a note head, sized for the adaptive
+     icon's safe zone. Also the launch splash. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <group android:translateX="512" android:translateY="512">
+        <group android:scaleX="0.8" android:scaleY="0.8">
+            <group android:translateX="-480" android:translateY="-534">
+                <!-- A soft halo in place of the desktop icon's glow -->
+                <path
+                    android:strokeColor="#2E2DD4BF"
+                    android:strokeWidth="150"
+                    android:strokeLineCap="round"
+                    android:pathData="M640,400C640,270 350,270 350,400C350,500 640,460 640,660C640,790 350,790 350,660M640,400V250" />
+                <group android:pivotX="640" android:pivotY="272" android:rotation="-20">
+                    <path
+                        android:fillColor="#2E2DD4BF"
+                        android:pathData="M550,272a90,72 0 1,0 180,0a90,72 0 1,0 -180,0z" />
+                </group>
+                <path
+                    android:strokeWidth="84"
+                    android:strokeLineCap="round"
+                    android:pathData="M640,400C640,270 350,270 350,400C350,500 640,460 640,660C640,790 350,790 350,660M640,400V250">
+                    <aapt:attr name="android:strokeColor">
+                        <gradient android:type="linear" android:startX="300" android:startY="800" android:endX="700" android:endY="240">
+                            <item android:offset="0" android:color="#FFFFFFFF" />
+                            <item android:offset="0.55" android:color="#FFD9E6FF" />
+                            <item android:offset="1" android:color="#FF9DB4FF" />
+                        </gradient>
+                    </aapt:attr>
+                </path>
+                <group android:pivotX="640" android:pivotY="272" android:rotation="-20">
+                    <path android:pathData="M550,272a90,72 0 1,0 180,0a90,72 0 1,0 -180,0z">
+                        <aapt:attr name="android:fillColor">
+                            <gradient android:type="linear" android:startX="550" android:startY="344" android:endX="730" android:endY="200">
+                                <item android:offset="0" android:color="#FFFFFFFF" />
+                                <item android:offset="1" android:color="#FFD9E6FF" />
+                            </gradient>
+                        </aapt:attr>
+                    </path>
+                </group>
+            </group>
+        </group>
+    </group>
+</vector>

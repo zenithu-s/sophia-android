@@ -1,0 +1,124 @@
+Starting a Gradle Daemon, 1 busy and 1 incompatible Daemons could not be reused, use --status for details
+WARNING: We recommend using a newer Android Gradle plugin to use compile SDK version 37.0
+
+This Android Gradle plugin (9.1.0) was tested up to compile SDK version 36.1.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compile SDK version 37.0.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compile SDK version 37.0 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=37.0
+to this project's gradle.properties.
+> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preWebReleaseBuild UP-TO-DATE
+> Task :app:mergeWebReleaseJniLibFolders
+> Task :app:mergeWebReleaseNativeLibs
+> Task :app:mergeWebReleaseArtProfile
+
+> Task :app:stripWebReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so. Run with --info option to learn more.
+
+> Task :app:checkWebReleaseDuplicateClasses
+> Task :app:extractWebReleaseNativeSymbolTables
+> Task :app:mergeWebReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:generateWebReleaseBuildConfig
+> Task :app:generateWebReleaseResources
+> Task :app:expandWebReleaseL8ArtProfileWildcards
+> Task :app:packageWebReleaseResources
+> Task :app:processWebReleaseNavigationResources
+> Task :app:javaPreCompileWebRelease
+> Task :app:parseWebReleaseLocalResources
+> Task :app:mapWebReleaseSourceSetPaths
+> Task :app:checkWebReleaseAarMetadata
+> Task :app:generateWebReleaseRFile
+> Task :app:compileWebReleaseNavigationResources
+> Task :app:createWebReleaseCompatibleScreenManifests
+> Task :app:kspWebReleaseKotlin
+> Task :app:extractDeepLinksWebRelease
+> Task :app:mergeWebReleaseResources
+> Task :app:processWebReleaseMainManifest
+> Task :app:processWebReleaseManifest
+> Task :app:extractProguardFiles
+> Task :app:mergeWebReleaseStartupProfile
+> Task :app:processWebReleaseManifestForPackage
+> Task :app:generateWebReleaseAssets UP-TO-DATE
+> Task :app:mergeWebReleaseAssets
+> Task :app:compressWebReleaseAssets
+> Task :app:extractWebReleaseVersionControlInfo
+> Task :app:collectWebReleaseDependencies
+> Task :app:sdkWebReleaseDependencyData
+> Task :app:validateSigningWebRelease
+> Task :app:writeWebReleaseAppMetadata
+> Task :app:writeWebReleaseSigningConfigVersions
+> Task :app:processWebReleaseResources
+> Task :app:compileWebReleaseKotlin
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:6:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:7:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:8:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:9:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:10:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:11:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:12:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:13:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:14:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:15:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:16:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:23:36 Unresolved reference 'CarContext'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:23:50 Unresolved reference 'Screen'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:24:35 Unresolved reference 'Template'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:25:32 Unresolved reference 'carContext'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:38:26 Unresolved reference 'Action'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:39:23 Unresolved reference 'CarText'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:40:22 Unresolved reference 'CarIcon'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:41:33 Unresolved reference 'OnClickListener'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:44:31 Unresolved reference 'Action'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:45:23 Unresolved reference 'CarText'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:46:22 Unresolved reference 'CarIcon'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:47:33 Unresolved reference 'OnClickListener'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:50:26 Unresolved reference 'Action'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:51:23 Unresolved reference 'CarText'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:52:22 Unresolved reference 'CarIcon'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:53:33 Unresolved reference 'OnClickListener'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:56:19 Unresolved reference 'Row'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:57:23 Unresolved reference 'CarText'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:58:22 Unresolved reference 'CarText'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:61:24 Unresolved reference 'ItemList'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:65:16 Unresolved reference 'ListTemplate'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:66:23 Unresolved reference 'CarText'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/NowPlayingScreen.kt:69:17 Unresolved reference 'ActionStrip'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:4:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:5:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:6:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:7:17 Unresolved reference 'car'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:9:29 Unresolved reference 'CarAppService'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:10:41 Unresolved reference 'HostValidator'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:11:16 Unresolved reference 'HostValidator'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:14:37 Unresolved reference 'Session'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:18:38 Unresolved reference 'Session'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:19:54 Unresolved reference 'Screen'.
+e: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/SophiaCarAppService.kt:20:37 Unresolved reference 'carContext'.
+
+> Task :app:compileWebReleaseKotlin FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileWebReleaseKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 6m 3s
+37 actionable tasks: 37 executed
