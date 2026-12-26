@@ -25,10 +25,13 @@ import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import android.os.Bundle
 import androidx.media3.session.CommandButton
 import androidx.media3.session.DefaultMediaNotificationProvider
+import androidx.media3.session.MediaSession
+import androidx.media3.session.MediaSession.ControllerInfo
+import androidx.media3.session.MediaSession.ConnectionResult
+import androidx.media3.session.MediaSession.MediaItemsWithStartPosition
+import androidx.media3.session.MediaSessionService
 import androidx.media3.session.SessionCommand
 import androidx.media3.session.SessionResult
-import androidx.media3.session.MediaSession
-import androidx.media3.session.MediaSessionService
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
 import com.sophia.music.MainActivity
@@ -89,7 +92,7 @@ class PlaybackService : MediaSessionService() {
      * crossfade the song on its way out keeps playing on the old one (the tail) while the
      * session moves to a new one, and once the tail is done it waits as the spare.
      */
-    private class Lane(val player: ExoPlayer, val fx: FxProcessor, val tap: BeatTap, val hiRes: Boolean)
+    private class Lane(val player: ExoPlayer, val fx: FxProcessor, val tap: BeatTap, val hiRes: Boolean, val vocal: VocalProcessor)
 
     private lateinit var lane: Lane
     private val player: ExoPlayer get() = lane.player
@@ -146,10 +149,11 @@ class PlaybackService : MediaSessionService() {
     private fun buildLane(hiRes: Boolean): Lane {
         val fx = FxProcessor().also { it.settings = fxSettings }
         val tap = BeatTap()
+        val vocal = VocalProcessor().also { it.amount = prefs.sing }
         val renderers = object : DefaultRenderersFactory(this) {
             override fun buildAudioSink(context: Context, enableFloatOutput: Boolean, enableAudioTrackPlaybackParams: Boolean): AudioSink =
                 DefaultAudioSink.Builder(context)
-                    .setAudioProcessors(arrayOf(HiResInput(), fx, TeeAudioProcessor(tap)))
+                    .setAudioProcessors(arrayOf(HiResInput(), fx, vocal, TeeAudioProcessor(tap)))
                     .setEnableFloatOutput(hiRes)
                     .setEnableAudioTrackPlaybackParams(enableAudioTrackPlaybackParams)
                     .build()
@@ -172,7 +176,7 @@ class PlaybackService : MediaSessionService() {
                     .setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true)
                     .build()
             }
-        return Lane(player, fx, tap, hiRes)
+        return Lane(player, fx, tap, hiRes, vocal)
     }
 
     /** Make [next] the lane the session, the listeners and every control work on. */
@@ -278,16 +282,14 @@ class PlaybackService : MediaSessionService() {
     }
 
     private val callback = object : MediaSession.Callback {
-        override fun onAddMediaItems(
-            mediaSession: MediaSession,
+        override fun onConnect(
+            session: MediaSession,
             controller: MediaSession.ControllerInfo,
-            mediaItems: MutableList<MediaItem>,
-        ): ListenableFuture<MutableList<MediaItem>> = Futures.immediateFuture(mediaItems.map(MediaItems::restoreUri).toMutableList())
-
-        override fun onConnect(session: MediaSession, controller: MediaSession.ControllerInfo): MediaSession.ConnectionResult =
+        ): MediaSession.ConnectionResult =
             MediaSession.ConnectionResult.AcceptedResultBuilder(session)
                 .setAvailableSessionCommands(
-                    MediaSession.ConnectionResult.DEFAULT_SESSION_COMMANDS.buildUpon().add(LIKE).add(SHUFFLE).build(),
+                    MediaSession.ConnectionResult.DEFAULT_SESSION_COMMANDS.buildUpon()
+                        .add(LIKE).add(SHUFFLE).build()
                 )
                 .build()
 
@@ -308,24 +310,9 @@ class PlaybackService : MediaSessionService() {
                     }
                 }
                 SHUFFLE.customAction -> player.shuffleModeEnabled = !player.shuffleModeEnabled
-                else -> return Futures.immediateFuture(SessionResult(SessionResult.RESULT_ERROR_NOT_SUPPORTED))
+                else -> return Futures.immediateFuture<SessionResult>(SessionResult(SessionResult.RESULT_ERROR_NOT_SUPPORTED))
             }
-            return Futures.immediateFuture(SessionResult(SessionResult.RESULT_SUCCESS))
-        }
-
-        override fun onPlaybackResumption(
-            mediaSession: MediaSession,
-            controller: MediaSession.ControllerInfo,
-        ): ListenableFuture<MediaSession.MediaItemsWithStartPosition> {
-            val saved = graph.savedQueueBlocking()
-                ?: return Futures.immediateFailedFuture(UnsupportedOperationException("Nothing played yet"))
-            return Futures.immediateFuture(
-                MediaSession.MediaItemsWithStartPosition(
-                    saved.songs.map { (song, auto) -> MediaItems.of(song, auto) },
-                    saved.index,
-                    saved.positionMs,
-                ),
-            )
+            return Futures.immediateFuture<SessionResult>(SessionResult(SessionResult.RESULT_SUCCESS))
         }
     }
 
@@ -626,7 +613,7 @@ class PlaybackService : MediaSessionService() {
     /** Near the end of a song, with Crossfade or AutoMix on: is it time to bring the next one in? */
     private fun maybeMix() {
         val p = player
-        if (!p.isPlaying || PlayerHub.sleepAtSongEnd.value || p.repeatMode == Player.REPEAT_MODE_ONE) return
+        if (!prefs.mixEnabled || !p.isPlaying || PlayerHub.sleepAtSongEnd.value || p.repeatMode == Player.REPEAT_MODE_ONE) return
         val nextIndex = p.nextMediaItemIndex
         if (nextIndex == C.INDEX_UNSET) return
         val duration = p.duration
@@ -730,6 +717,7 @@ class PlaybackService : MediaSessionService() {
         val settings = if (p.fxOn) FxSettings.decode(p.fx) else FxSettings.FLAT
         fxSettings = settings
         listOfNotNull(lane, tail, spare).forEach { it.fx.settings = settings }
+        listOfNotNull(lane, tail, spare).forEach { it.vocal.amount = p.sing }
         player.playbackParameters = PlaybackParameters(settings.playbackSpeed, settings.playbackPitch)
         if (player.skipSilenceEnabled != p.skipSilence) player.skipSilenceEnabled = p.skipSilence
         effects?.apply(p)

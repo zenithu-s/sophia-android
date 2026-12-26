@@ -1,0 +1,100 @@
+WARNING: We recommend using a newer Android Gradle plugin to use compile SDK version 37.0
+
+This Android Gradle plugin (9.1.0) was tested up to compile SDK version 36.1.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compile SDK version 37.0.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compile SDK version 37.0 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=37.0
+to this project's gradle.properties.
+> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preWebReleaseBuild UP-TO-DATE
+> Task :app:mergeWebReleaseJniLibFolders
+> Task :app:mergeWebReleaseNativeLibs
+> Task :app:generateWebReleaseBuildConfig FROM-CACHE
+> Task :app:generateWebReleaseResources FROM-CACHE
+
+> Task :app:stripWebReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so. Run with --info option to learn more.
+
+> Task :app:mergeWebReleaseArtProfile
+> Task :app:packageWebReleaseResources FROM-CACHE
+> Task :app:extractWebReleaseNativeSymbolTables FROM-CACHE
+> Task :app:mergeWebReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:expandWebReleaseL8ArtProfileWildcards FROM-CACHE
+> Task :app:processWebReleaseNavigationResources FROM-CACHE
+> Task :app:parseWebReleaseLocalResources FROM-CACHE
+> Task :app:generateWebReleaseRFile FROM-CACHE
+> Task :app:checkWebReleaseDuplicateClasses
+> Task :app:javaPreCompileWebRelease FROM-CACHE
+> Task :app:mapWebReleaseSourceSetPaths
+> Task :app:compileWebReleaseNavigationResources FROM-CACHE
+> Task :app:checkWebReleaseAarMetadata
+> Task :app:mergeWebReleaseResources FROM-CACHE
+> Task :app:createWebReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksWebRelease FROM-CACHE
+> Task :app:processWebReleaseMainManifest
+> Task :app:processWebReleaseManifest
+> Task :app:extractProguardFiles
+> Task :app:mergeWebReleaseStartupProfile UP-TO-DATE
+> Task :app:generateWebReleaseAssets UP-TO-DATE
+> Task :app:mergeWebReleaseAssets
+> Task :app:compressWebReleaseAssets FROM-CACHE
+> Task :app:extractWebReleaseVersionControlInfo
+> Task :app:kspWebReleaseKotlin
+> Task :app:collectWebReleaseDependencies
+> Task :app:sdkWebReleaseDependencyData
+> Task :app:validateSigningWebRelease
+> Task :app:writeWebReleaseAppMetadata
+> Task :app:writeWebReleaseSigningConfigVersions
+> Task :app:processWebReleaseManifestForPackage
+> Task :app:processWebReleaseResources
+> Task :app:compileWebReleaseKotlin
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/MainActivity.kt:54:9 'fun enterPictureInPictureMode(): Unit' is deprecated. Deprecated in Java.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/data/scrobble/Scrobbler.kt:243:27 Unnecessary safe call on a non-null receiver of type 'JsonObject'.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/data/social/Social.kt:196:59 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Profile'.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/data/social/Social.kt:196:98 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Profile'.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/AudioEffects.kt:9:8 'class Virtualizer : AudioEffect' is deprecated. Deprecated in Java.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/AudioEffects.kt:27:24 'class Virtualizer : AudioEffect' is deprecated. Deprecated in Java.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/AudioEffects.kt:54:39 'constructor(p0: Int, p1: Int): Virtualizer' is deprecated. Deprecated in Java.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/AudioEffects.kt:57:28 'val strengthSupported: Boolean' is deprecated. Deprecated in Java.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/AudioEffects.kt:57:50 'fun setStrength(p0: Short): Unit' is deprecated. Deprecated in Java.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/FxProcessor.kt:120:35 Unnecessary safe call on a non-null receiver of type 'Orbit8D'.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/MediaItems.kt:41:25 'fun bundleOf(vararg pairs: Pair<String, Any?>): Bundle' is deprecated. This method does not provide type safety at compile time. Use the platform `Bundle` class directly instead.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/PlaybackService.kt:149:22 'fun setEnableAudioTrackPlaybackParams(p0: Boolean): DefaultAudioSink.Builder' is deprecated. Deprecated in Java.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/PlaybackService.kt:276:43 'constructor(p0: MediaSession): MediaSession.ConnectionResult.AcceptedResultBuilder' is deprecated. Deprecated in Java.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/player/PlaybackService.kt:304:22 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/account/AccountFlow.kt:81:8 'class PasswordVisualTransformation : VisualTransformation' is deprecated. The TextField flavors that use VisualTransformation are deprecated. Please refer to BasicSecureTextField and other SecureTextField composables for password inputs.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/account/AccountFlow.kt:82:8 'fun interface VisualTransformation : Any' is deprecated. The TextField flavors that use VisualTransformation are deprecated. Please refer to OutputTransformation.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/account/AccountFlow.kt:505:17 'fun BasicTextField(value: String, onValueChange: (String) -> Unit, modifier: Modifier = ..., enabled: Boolean = ..., readOnly: Boolean = ..., textStyle: TextStyle = ..., keyboardOptions: KeyboardOptions = ..., keyboardActions: KeyboardActions = ..., singleLine: Boolean = ..., maxLines: Int = ..., minLines: Int = ..., visualTransformation: VisualTransformation = ..., onTextLayout: (TextLayoutResult) -> Unit = ..., interactionSource: MutableInteractionSource? = ..., cursorBrush: Brush = ..., decorationBox: ComposableFunction1<ComposableFunction0<Unit>, Unit> = ...): Unit' is deprecated. Use the BasicTextField(state: TextFieldState, ...) overload instead. To migrate: create a TextFieldState via rememberTextFieldState(initialText) in composition or TextFieldState(initialText) in a state holder; read text from state.text and update it programmatically via state.edit { ... } or state.setTextAndPlaceCursorAtEnd(text); observe text changes for side effects via snapshotFlow { state.text }.collect { ... }; and replace onValueChange input filtering with InputTransformation, visualTransformation with OutputTransformation (or BasicSecureTextField for passwords), singleLine/maxLines/minLines with TextFieldLineLimits, decorationBox with TextFieldDecorator, and keyboardActions with KeyboardActionHandler. See https://developer.android.com/develop/ui/compose/text/migrate-state-based for full migration guidance.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/account/AccountFlow.kt:511:70 'constructor(mask: Char = ...): PasswordVisualTransformation' is deprecated. The TextField flavors that use VisualTransformation are deprecated. Please refer to BasicSecureTextField and other SecureTextField composables for password inputs.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/account/AccountFlow.kt:511:106 'fun interface VisualTransformation : Any' is deprecated. The TextField flavors that use VisualTransformation are deprecated. Please refer to OutputTransformation.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/components/Glass.kt:127:38 Unnecessary non-null assertion (!!) on a non-null receiver of type 'GlassBackdrop'.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/library/LikedScreen.kt:137:13 'fun BasicTextField(value: String, onValueChange: (String) -> Unit, modifier: Modifier = ..., enabled: Boolean = ..., readOnly: Boolean = ..., textStyle: TextStyle = ..., keyboardOptions: KeyboardOptions = ..., keyboardActions: KeyboardActions = ..., singleLine: Boolean = ..., maxLines: Int = ..., minLines: Int = ..., visualTransformation: VisualTransformation = ..., onTextLayout: (TextLayoutResult) -> Unit = ..., interactionSource: MutableInteractionSource? = ..., cursorBrush: Brush = ..., decorationBox: ComposableFunction1<ComposableFunction0<Unit>, Unit> = ...): Unit' is deprecated. Use the BasicTextField(state: TextFieldState, ...) overload instead. To migrate: create a TextFieldState via rememberTextFieldState(initialText) in composition or TextFieldState(initialText) in a state holder; read text from state.text and update it programmatically via state.edit { ... } or state.setTextAndPlaceCursorAtEnd(text); observe text changes for side effects via snapshotFlow { state.text }.collect { ... }; and replace onValueChange input filtering with InputTransformation, visualTransformation with OutputTransformation (or BasicSecureTextField for passwords), singleLine/maxLines/minLines with TextFieldLineLimits, decorationBox with TextFieldDecorator, and keyboardActions with KeyboardActionHandler. See https://developer.android.com/develop/ui/compose/text/migrate-state-based for full migration guidance.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/pages/Collection.kt:121:142 Unnecessary non-null assertion (!!) on a non-null receiver of type '() -> Unit'.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/player/LyricsExtras.kt:199:44 'fun rememberModalBottomSheetState(skipPartiallyExpanded: Boolean = ..., confirmValueChange: (SheetValue) -> Boolean = ...): SheetState' is deprecated. Use rememberBottomSheetState with Hidden initial value.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/player/SoundSheet.kt:91:22 'fun rememberModalBottomSheetState(skipPartiallyExpanded: Boolean = ..., confirmValueChange: (SheetValue) -> Boolean = ...): SheetState' is deprecated. Use rememberBottomSheetState with Hidden initial value.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/search/SearchScreen.kt:235:13 'fun BasicTextField(value: String, onValueChange: (String) -> Unit, modifier: Modifier = ..., enabled: Boolean = ..., readOnly: Boolean = ..., textStyle: TextStyle = ..., keyboardOptions: KeyboardOptions = ..., keyboardActions: KeyboardActions = ..., singleLine: Boolean = ..., maxLines: Int = ..., minLines: Int = ..., visualTransformation: VisualTransformation = ..., onTextLayout: (TextLayoutResult) -> Unit = ..., interactionSource: MutableInteractionSource? = ..., cursorBrush: Brush = ..., decorationBox: ComposableFunction1<ComposableFunction0<Unit>, Unit> = ...): Unit' is deprecated. Use the BasicTextField(state: TextFieldState, ...) overload instead. To migrate: create a TextFieldState via rememberTextFieldState(initialText) in composition or TextFieldState(initialText) in a state holder; read text from state.text and update it programmatically via state.edit { ... } or state.setTextAndPlaceCursorAtEnd(text); observe text changes for side effects via snapshotFlow { state.text }.collect { ... }; and replace onValueChange input filtering with InputTransformation, visualTransformation with OutputTransformation (or BasicSecureTextField for passwords), singleLine/maxLines/minLines with TextFieldLineLimits, decorationBox with TextFieldDecorator, and keyboardActions with KeyboardActionHandler. See https://developer.android.com/develop/ui/compose/text/migrate-state-based for full migration guidance.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/settings/ScrobbleSection.kt:25:8 'class PasswordVisualTransformation : VisualTransformation' is deprecated. The TextField flavors that use VisualTransformation are deprecated. Please refer to BasicSecureTextField and other SecureTextField composables for password inputs.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/settings/ScrobbleSection.kt:103:44 'constructor(mask: Char = ...): PasswordVisualTransformation' is deprecated. The TextField flavors that use VisualTransformation are deprecated. Please refer to BasicSecureTextField and other SecureTextField composables for password inputs.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/settings/ScrobbleSection.kt:103:111 'fun interface VisualTransformation : Any' is deprecated. The TextField flavors that use VisualTransformation are deprecated. Please refer to OutputTransformation.
+w: file:///C:/Users/sasir/Sophia/app/src/main/java/com/sophia/music/ui/social/ChatScreen.kt:527:21 'val LocalClipboardManager: ProvidableCompositionLocal<ClipboardManager>' is deprecated. Use LocalClipboard instead which supports suspend functions.
+
+> Task :app:compileWebReleaseJavaWithJavac
+> Task :app:mergeWebReleaseGeneratedProguardFiles
+> Task :app:processWebReleaseJavaRes
+> Task :app:expandWebReleaseArtProfileWildcards
+> Task :app:mergeWebReleaseJavaResource
+> Task :app:produceWebReleaseComposeMapping
+> Task :app:generateWebReleaseLintVitalReportModel
+> Task :app:reportWebReleaseComposeMappingErrors
+> Task :app:lintVitalAnalyzeWebRelease
+> Task :app:minifyWebReleaseWithR8
