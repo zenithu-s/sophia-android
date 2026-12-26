@@ -15,8 +15,8 @@ android {
         applicationId = "com.sophia.music"
         minSdk = 26
         targetSdk = 37
-        versionCode = 9
-        versionName = "1.0.8"
+        versionCode = 10
+        versionName = "1.0.9"
         // Every build is labelled beta until the first full release
         buildConfigField("boolean", "BETA", "true")
         // The account server; a test build can point at a local one: -PcloudBase=http://10.0.2.2:8787

@@ -4,12 +4,11 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
-import androidx.room.Upsert
 import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface AudiobookDao {
-    @Upsert
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun saveBook(book: AudiobookEntity)
 
     @Query("SELECT * FROM audiobooks WHERE deleted = 0 ORDER BY savedAt DESC")
@@ -33,7 +32,7 @@ interface AudiobookDao {
     @Query("DELETE FROM audiobook_chapters WHERE bookId = :bookId")
     suspend fun clearChapters(bookId: String)
 
-    @Upsert
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun saveProgress(progress: BookProgressEntity)
 
     @Query("SELECT * FROM audiobook_progress WHERE bookId = :bookId")

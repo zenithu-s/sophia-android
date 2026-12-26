@@ -9,7 +9,6 @@ import androidx.room.Query
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.Transaction
-import androidx.room.Upsert
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.flow.Flow
@@ -228,7 +227,7 @@ interface PlaylistDao {
 
 @Dao
 interface SavedDao {
-    @Upsert
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun saveAlbum(album: SavedAlbumEntity)
 
     @Query("UPDATE saved_albums SET deleted = 1, dirty = 1, savedAt = :now WHERE id = :id")
@@ -264,7 +263,7 @@ interface SavedDao {
     @Query("UPDATE saved_artists SET dirty = 1")
     suspend fun markAllArtistsDirty()
 
-    @Upsert
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun saveArtist(artist: SavedArtistEntity)
 
     @Query("UPDATE saved_artists SET deleted = 1, dirty = 1, savedAt = :now WHERE id = :id")
@@ -279,7 +278,7 @@ interface SavedDao {
 
 @Dao
 interface DownloadDao {
-    @Upsert
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun put(download: DownloadEntity)
 
     @Query("SELECT * FROM downloads WHERE songId = :id")
@@ -315,7 +314,7 @@ interface LyricsDao {
     @Query("SELECT * FROM lyrics WHERE songId = :id")
     suspend fun get(id: String): LyricsEntity?
 
-    @Upsert
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun put(lyrics: LyricsEntity)
 
     @Query("UPDATE lyrics SET offsetMs = :offset WHERE songId = :id")
@@ -324,7 +323,7 @@ interface LyricsDao {
 
 @Dao
 interface SearchDao {
-    @Upsert
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun remember(search: SearchEntity)
 
     @Query("SELECT query FROM searches ORDER BY at DESC LIMIT 12")
