@@ -1,13 +1,14 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "date": "2026-12-26",
-  "apk": "https://github.com/zenithu-s/sophia-android/releases/download/v1.0.4/app-web-release.apk",
+  "apk": "https://github.com/zenithu-s/sophia-android/releases/download/v1.0.5/app-web-release.apk",
   "size": 19941645,
-  "sha256": "6323ed6deebff2913c8ab2e8caab800c762fd27737ca8bf9fa8ebb9b975fceea",
+  "sha256": "f6b98172b00d94e19fff9ba34e62e2689b580313d8fee3453a99428fa5bc3172",
   "minSdk": 26,
   "notes": [
-    { "kind": "fix", "title": "Crash on open", "text": "Fixed startup crash: MainActivity now calls super.onCreate() before accessing app state, preventing the splash-screen-then-crash issue on phone." },
+    { "kind": "fix", "title": "Crash after welcome", "text": "Fixed crash that happened after the welcome screen: PlaybackService startup exceptions no longer kill the app, and audio session initialization is protected against device incompatibility." },
+    { "kind": "fix", "title": "Crash on open", "text": "MainActivity now calls super.onCreate() before accessing app state, preventing the splash-screen-then-crash issue on phone." },
     { "kind": "new", "title": "Android TV", "text": "Added Leanback browse activity for Android TV and Android TV stick/box. Large-card interface navigable with D-pad or remote; playback uses the same media session as the phone app." },
     { "kind": "unchanged", "title": "Android Auto", "text": "car-app 1.1.0 media app continues to work on Android Auto and Android Automotive head units." }
   ],
