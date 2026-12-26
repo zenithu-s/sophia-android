@@ -99,7 +99,7 @@ class PlaybackService : MediaSessionService() {
     private val preloader by lazy { Preloader(this, scope, { player }, graph.streams, graph.dataSources) }
     private var fxSettings = FxSettings.FLAT
     /** DJ mode: the host voice and how deep it ducks the music while talking. */
-    private val dj = Dj(this) { ducking = it }
+    private lateinit var dj: Dj
     @Volatile private var ducking = false
     private var effects: AudioEffects? = null
 
@@ -217,6 +217,7 @@ class PlaybackService : MediaSessionService() {
     override fun onCreate() {
         super.onCreate()
         try {
+            dj = Dj(this) { ducking = it }
             adopt(buildLane(prefs.hiResOutput))
             if (audioSession != C.AUDIO_SESSION_ID_UNSET) effects = AudioEffects(this, audioSession).also { it.apply(prefs) }
             // Headphones in or out, Bluetooth on or off: the system effects start again on the new route
@@ -259,7 +260,7 @@ class PlaybackService : MediaSessionService() {
     }
 
     override fun onDestroy() {
-        dj.release()
+        if (::dj.isInitialized) dj.release()
         current = null
         playing = false
         finishListen()
