@@ -1,16 +1,15 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "date": "2026-12-26",
-  "apk": "https://github.com/zenithu-s/sophia-android/releases/download/v1.0.3/app-web-release.apk",
-  "size": 18304078,
-  "sha256": "08c0fd5b1f4ed07b9ef987e89c09cb0a86f378f70ccc3ffdf078f90c6f80fdd0",
+  "apk": "https://github.com/zenithu-s/sophia-android/releases/download/v1.0.4/app-web-release.apk",
+  "size": 19941645,
+  "sha256": "6323ed6deebff2913c8ab2e8caab800c762fd27737ca8bf9fa8ebb9b975fceea",
   "minSdk": 26,
   "notes": [
-    { "kind": "new", "title": "Theme colour", "text": "Choose an accent colour (8 presets or custom hex) to recolour the app theme." },
-    { "kind": "new", "title": "DJ mode", "text": "Spotify DJ-like voice announcements between tracks, with music ducking while speaking." },
-    { "kind": "new", "title": "Download with FX", "text": "Download a song to your Music folder with a sound effect baked in (8D, Orbital, Bass Boost, etc.)." },
-    { "kind": "new", "title": "About image", "text": "Updated the made-by-Sophia image on the About screen." }
+    { "kind": "fix", "title": "Crash on open", "text": "Fixed startup crash: MainActivity now calls super.onCreate() before accessing app state, preventing the splash-screen-then-crash issue on phone." },
+    { "kind": "new", "title": "Android TV", "text": "Added Leanback browse activity for Android TV and Android TV stick/box. Large-card interface navigable with D-pad or remote; playback uses the same media session as the phone app." },
+    { "kind": "unchanged", "title": "Android Auto", "text": "car-app 1.1.0 media app continues to work on Android Auto and Android Automotive head units." }
   ],
   "beta": true
 }
