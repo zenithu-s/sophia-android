@@ -1,17 +1,22 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "date": "2026-12-26",
-  "apk": "https://github.com/zenithu-s/sophia-android/releases/download/v1.0.6/app-web-release.apk",
-  "size": 19941645,
-  "sha256": "8ed78d633be307cd82acf4b905982b1db037ef3652ce5ec5d52266ad96454a9c",
+  "apk": "https://github.com/zenithu-s/sophia-android/releases/download/v1.0.7/app-web-release.apk",
+  "size": 20043089,
+  "sha256": "393b1eb75ff5a39c2895517f8f53878e37395dec1196ed19b6abe37d4a010b99",
   "minSdk": 26,
   "notes": [
-    { "kind": "fix", "title": "Crash after welcome (v1.0.3 regression)", "text": "Fixed crash after the welcome screen: Dj (new in v1.0.3) creates TextToSpeech in PlaybackService's constructor. On devices where TextToSpeech can't initialize, the service constructor throws and the app dies right after welcome. Moved Dj initialization to onCreate() with try/catch." },
-    { "kind": "fix", "title": "Crash after welcome", "text": "PlaybackService startup exceptions no longer kill the app, and audio session initialization is protected against device incompatibility." },
-    { "kind": "fix", "title": "Crash on open", "text": "MainActivity now calls super.onCreate() before accessing app state, preventing the splash-screen-then-crash issue on phone." },
-    { "kind": "new", "title": "Android TV", "text": "Added Leanback browse activity for Android TV and Android TV stick/box. Large-card interface navigable with D-pad or remote; playback uses the same media session as the phone app." },
-    { "kind": "unchanged", "title": "Android Auto", "text": "car-app 1.1.0 media app continues to work on Android Auto and Android Automotive head units." }
+    { "kind": "new", "title": "Lossless streaming", "text": "When YouTube offers FLAC or ALAC, it's chosen over lossy codecs. Shows \"Lossless\" on the quality badge." },
+    { "kind": "new", "title": "Dolby Atmos", "text": "Prefer E-AC-3 JOC (Dolby Atmos) streams. Shows \"Atmos\" on the quality badge when spatial." },
+    { "kind": "new", "title": "Liquid glass UI", "text": "Translucent, graded glass surfaces on Now Playing. Toggle in Settings." },
+    { "kind": "new", "title": "Sophia Sing", "text": "Centre-channel vocal reduction for karaoke. Slider in Settings strips the voice while keeping bass and drums." },
+    { "kind": "new", "title": "DJ Mix / AutoMix", "text": "On/off switch for seamless transitions between songs." },
+    { "kind": "new", "title": "Podcasts", "text": "Search iTunes for podcasts, subscribe, and play episodes with resume position." },
+    { "kind": "fix", "title": "DJ Mix on/off", "text": "mixEnabled pref gates AutoMix/Crossfade; off = hard cut like Fade." },
+    { "kind": "unchanged", "title": "Android Auto", "text": "MediaBrowserService intent filter + car app meta-data verified in APK manifest." },
+    { "kind": "unchanged", "title": "Android TV", "text": "Leanback 1.2.0 browse activity." },
+    { "kind": "unchanged", "title": "Audiobooks", "text": "LibriVox + Internet Archive + RSS, Room DB, library tab." }
   ],
   "beta": true
 }
