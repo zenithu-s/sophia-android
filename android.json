@@ -1,23 +1,47 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.1",
+  "versionCode": 11,
+  "versionName": "1.1.0",
   "date": "2026-12-27",
-  "apk": "https://github.com/zenithu-s/sophia-android/releases/download/v1.1.1/app-web-release.apk",
-  "size": 20140707,
-  "sha256": "da4c0327825a85efb801334c9e77a6d3ecb18220fb570274902fe5363af35c53",
+  "apk": "https://github.com/zenithu-s/sophia-android/releases/download/v1.1.0/app-web-release.apk",
+  "size": 20112605,
+  "sha256": "f6237980a0445d46611b25b1d399af8ce7b49bbfffa0bc81db965d46e9cc54bc",
   "minSdk": 26,
   "notes": [
-    { "kind": "feature", "title": "App icons", "text": "7 launcher icons: default, night, glass, gold, forest, ocean, aurora." },
-    { "kind": "feature", "title": "Home-screen widgets", "text": "Player widgets in 1×1, 2×2 and 4×2 sizes with play/prev/next." },
-    { "kind": "feature", "title": "Lock screen", "text": "Shows the current song and playback controls while the device is locked." },
-    { "kind": "feature", "title": "Music alarm", "text": "Wake up to music at a set time." },
-    { "kind": "new", "title": "DJ Mix", "text": "BPM/key per track, Auto/Manual transition kind, crossfade slider (0–10s) on every playlist." },
-    { "kind": "new", "title": "Guitar Chords", "text": "Chord library toggle on Now Playing." },
-    { "kind": "new", "title": "Poster & Lyric Share Studio", "text": "1–5 song poster editor with backgrounds, text, MP4 export." },
-    { "kind": "new", "title": "Ambient Mode", "text": "OLED-safe dimmed clock, slow particles, keep-screen-awake." },
-    { "kind": "new", "title": "Podcasts & Audiobooks", "text": "Real iTunes Top Charts + LibriVox data, no placeholder lists." },
-    { "kind": "new", "title": "Liquid Glass UI", "text": "Gated by preference." },
-    { "kind": "new", "title": "Live Audio Quality badges", "text": "Live audio quality badges." }
+    {
+      "kind": "feature",
+      "title": "DJ Mix",
+      "text": "BPM/key per track, Auto/Manual transition kind, crossfade slider (0\u201310s) on every playlist."
+    },
+    {
+      "kind": "new",
+      "title": "Guitar Chords",
+      "text": "Chord library toggle on Now Playing."
+    },
+    {
+      "kind": "new",
+      "title": "Poster & Lyric Share Studio",
+      "text": "1\u20135 song poster editor with backgrounds, text, MP4 export."
+    },
+    {
+      "kind": "new",
+      "title": "Ambient Mode",
+      "text": "OLED-safe dimmed clock, slow particles, keep-screen-awake."
+    },
+    {
+      "kind": "new",
+      "title": "Podcasts & Audiobooks",
+      "text": "Real iTunes Top Charts + LibriVox data, no placeholder lists."
+    },
+    {
+      "kind": "new",
+      "title": "Liquid Glass UI",
+      "text": "Gated by preference."
+    },
+    {
+      "kind": "new",
+      "title": "Live Audio Quality badges",
+      "text": "Live audio quality badges."
+    }
   ],
   "beta": true
 }
